@@ -1,2 +1,4 @@
 # qaxmsawh
-Laboratornaya rabota 06 - Jenkins + GitHub webhook
+
+Лабораторная работа 06. Интеграция Jenkins с GitHub.
+Сборка запускается по webhook.
